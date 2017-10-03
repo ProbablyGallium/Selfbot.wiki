@@ -6,4 +6,10 @@ Wtf is Rich Presence, you may be asking? Here's a little preview.
 
 ![](https://asianboi.ratelimited.me/30f7a4.png)
 
+You want it, you say? Say no more.
+
+### How do I get this glorious Rich Presence???
+
+Well, first things first, you'll need to install the beta or `master` branch of discord.js.
+
 # GUIDE IS CURRENTLY UNFINISHED, CHECK BACK LATER
