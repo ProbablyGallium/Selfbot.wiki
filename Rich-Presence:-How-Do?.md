@@ -10,6 +10,8 @@ You want it, you say? Say no more.
 
 ### How do I get this glorious Rich Presence???
 
-Well, first things first, you'll need to install the beta or `master` branch of discord.js.
+Well, first things first, you'll need to install the beta or `master` branch of discord.js. To do this, type:
+
+    npm i -S hydrabolt/discord.js
 
 # GUIDE IS CURRENTLY UNFINISHED, CHECK BACK LATER
